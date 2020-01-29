@@ -1,9 +1,28 @@
+We are using the [vuejs webpack template](https://vuejs-templates.github.io/webpack).
+
+
 ## Have these packages installed
 Node `v13.7.0`  
 NPM `v6.13.6 `  
 Yarn `1.21.1`   
 
 ## Run these commands
-`yarn global add vue-cli@2.9.6`
+`npm install -g @vue/cli`
+
+
+
+Running eslint --fix to comply with chosen preset rules...
+# ========================
+
+
+> chemreg_vuejs@1.0.0 lint /Users/dlyons/devel/chemreg_vuejs
+> eslint --ext .js,.vue src test/unit test/e2e/specs "--fix"
+
+
+To get started:
+
+  cd chemreg_vuejs
+  npm run dev
+
 
  
