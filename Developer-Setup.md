@@ -21,8 +21,10 @@ Running eslint --fix to comply with chosen preset rules...
 
 To get started:
 
-  cd chemreg_vuejs
-  npm run dev
+  git clone https://github.com/Chemical-Curation/chemcurator_vuejs.git 
+  cd chemcurator_vuejs
+  npm install
+  npm run serve
 
 
  
