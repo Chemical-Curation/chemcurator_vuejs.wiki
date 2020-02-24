@@ -14,5 +14,25 @@ NPM `v6.13.6 ` NPM is installed with NodeJS. Check with `npm -v`
   npm install
   npm run serve
   ```
+## Some other commands for maintenance
 
+### Compiles and minifies for production
+```
+npm run build
+```
+
+### Run your unit tests
+```
+npm run test:unit
+```
+
+### Run your end-to-end tests
+```
+npm run test:e2e
+```
+
+### Lints and fixes files
+```
+npm run lint
+```
  
