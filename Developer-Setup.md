@@ -2,7 +2,7 @@ We are using the [vuejs webpack template](https://vuejs-templates.github.io/webp
 
 
 ## Have these packages installed
-[NodeJS](https://nodejs.org/en/download/) `v13.7.0` Check with `node -v`
+[NodeJS](https://nodejs.org/en/download/) `v13.7.0` Check with `node -v`  
 NPM `v6.13.6 ` NPM is installed with NodeJS. Check with `npm -v` 
 
 
