@@ -11,6 +11,7 @@ NPM `v6.13.6 ` NPM is installed with NodeJS. Check with `npm -v`
   ```bash
   git clone https://github.com/Chemical-Curation/chemcurator_vuejs.git 
   cd chemcurator_vuejs
+  npm install -g @vue/cli
   npm install
   npm run serve
   ```
