@@ -1,4 +1,5 @@
 We are using the [vuejs webpack template](https://vuejs-templates.github.io/webpack).
+Our target browser is Chrome, you may experience problems with other browsers.  
 
 
 ## Have these packages installed
