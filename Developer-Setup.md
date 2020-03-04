@@ -16,6 +16,10 @@ NPM `v6.13.6 ` NPM is installed with NodeJS. Check with `npm -v`
   cd chemcurator_vuejs
   npm install -g @vue/cli
   npm install
+  ```
+
+Make a copy of `template.env` in project root and call it `.env`.
+  ```bash
   npm run serve
   ```
 ## Some other commands for maintenance
