@@ -103,5 +103,6 @@ stdout_logfile_maxbytes=0' > /etc/supervisor/conf.d/nginx.auto.conf \
  && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /srv/api
+VOLUME /tmp/indigo-service/upload
 EXPOSE 8002
 ```
