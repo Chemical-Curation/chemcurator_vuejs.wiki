@@ -8,4 +8,4 @@ MarvinJS is a web-based chemical-structure editor. We implement the use of Ketch
 
 ### Docker image
 
-The zip file `marvinjs-20.11.0-all.zip` and the `.cxl` license was provided by Chris Grulke. Extracted and put int o an `httpd` container which is pushed to the URL at `chemicalcuration`. Edits were made to the `index.html` and `css/index.css` files for sizing concerns.
+The zip file `marvinjs-20.11.0-all.zip` and the `.cxl` license was provided by Chris Grulke. Extracted and put into an `httpd` container which is pushed to the URL at `chemicalcuration`. Edits were made to the `index.html` and `css/index.css` files for sizing concerns.
