@@ -3,7 +3,7 @@
 MarvinJS is a web-based chemical-structure editor. We implement the use of Ketcher by way of Docker. To get MarvinJS running in the application:
 
 1. `docker pull chemicalcuration/marvin:latest`
-2. `docker run -p xxxx:8002 chemicalcuration/marvin:latest` where `xxxx` is the port number that you want to serve MarvinJS.
+2. `docker run -p xxxx:80 chemicalcuration/marvin:latest` where `xxxx` is the port number that you want to serve MarvinJS.
 3. Ensure that you have an .env file with the Marvin URL set.
 
 ### Docker image
