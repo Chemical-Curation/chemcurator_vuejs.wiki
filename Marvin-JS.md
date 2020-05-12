@@ -1,11 +1,15 @@
 [Website](https://chemaxon.com/products/marvin-js)
 
-MarvinJS is a web-based chemical-structure editor. We implement the use of Ketcher by way of Docker. To get MarvinJS running in the application:
+MarvinJS is a web-based chemical-structure editor. We implement the use of MarvinJS webservices by way of Docker. To get MarvinJS running in the application:
 
-1. `docker pull chemicalcuration/marvin:latest`
-2. `docker run -p xxxx:80 chemicalcuration/marvin:latest` where `xxxx` is the port number that you want to serve MarvinJS.
-3. Ensure that you have an .env file with the Marvin URL set.
-
-### Docker image
-
-The zip file `marvinjs-20.11.0-all.zip` and the `.cxl` license was provided by Chris Grulke. Extracted and put into an `httpd` container which is pushed to the URL at `chemicalcuration`. Edits were made to the `index.html` and `css/index.css` files for sizing concerns.
+1. Go to Chemaxon and create an account [here](https://pass.chemaxon.com/login).
+2. Pull the docker image from Chemaxon [https://chemaxon.com/products/marvin-js/download#docker](https://chemaxon.com/products/marvin-js/download#docker)
+    * This link will give you the commands to pull the image after you log into the repository with your public API key.
+    * `docker pull hub.chemaxon.com/cxn-docker-release/chemaxon/mjs-webservice:latest`
+3. The user license is pinned to the `#workshop_chemreg` channel in Slack, download it from there and put it at the root of this repository.
+4. To build the image, use the `Dockerfile.marvin`:
+    * `docker build --tag marvin -f Dockerfile.marvin .`
+5. Run the image as a container
+    * `docker run -d -p xxxx:8080 --name marvin marvin:latest` 
+    * where `xxxx` is the port number that you want to serve MarvinJS.
+6. Ensure that you have an .env file with the Marvin URL set at port `xxxx`.
