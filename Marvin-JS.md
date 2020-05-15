@@ -8,9 +8,10 @@ MarvinJS is a web-based chemical-structure editor. We implement the use of Marvi
     * Click on the "DOCKER" tab near the middle of the page.
     * This link will give you the commands to pull the image after you log into the repository with your public API key, then
     * `docker pull hub.chemaxon.com/cxn-docker-release/chemaxon/mjs-webservice:latest`
-3. The user license is pinned to the `#workshop_chemreg` channel in Slack, download it from there and put it at the root of this repository.
-4. To build the image, use the `Dockerfile.marvin`:
-    * `docker build --tag marvin -f Dockerfile.marvin .`
+3. The user license is pinned to the `#workshop_chemreg` channel in Slack, download it from there and put it in the "marvin" directory at the root of this repository.
+4. To build the image, use the `Dockerfile` in the "marvin" directory:
+    * `cd marvin`
+    * `docker build --tag marvin .`
 5. Run the image as a container
     * `docker run -d -p xxxx:8080 --name marvin marvin:latest` 
     * where `xxxx` is the port number that you want to serve MarvinJS.
