@@ -12,7 +12,7 @@ MarvinJS is a web-based chemical-structure editor. We implement the use of Marvi
 4. To build the image, use the `Dockerfile` in the "marvin" directory:
     * `cd marvin`
     * `docker build --tag marvin .`
-5. Run the image as a container
-    * `docker run -d -p xxxx:8080 --name marvin marvin:latest` 
+5. Run the Dockerfile as a container
+    * `docker run -d -p xxxx:8080 --name marvin marvin` 
     * where `xxxx` is the port number that you want to serve MarvinJS.
 6. Ensure that you have an .env file with the Marvin URL set at port `xxxx`.
