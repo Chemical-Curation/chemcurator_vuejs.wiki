@@ -16,3 +16,4 @@ MarvinJS is a web-based chemical-structure editor. We implement the use of Marvi
     * `docker run -d -p xxxx:8080 --name marvin marvin` 
     * where `xxxx` is the port number that you want to serve MarvinJS.
 6. Ensure that you have an .env file with the Marvin URL set at port `xxxx`.
+    * `VUE_APP_MARVIN_URL=http://localhost:xxxx`
