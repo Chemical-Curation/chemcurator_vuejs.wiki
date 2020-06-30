@@ -9,7 +9,7 @@ NPM `v6.13.6 ` NPM is installed with NodeJS. Check with `npm -v`
 
 ## To get started:
   
-  First set up [Ketcher](https://github.com/Chemical-Curation/chemcurator_vuejs/wiki/Ketcher) and [Marvin JS](https://github.com/Chemical-Curation/chemcurator_vuejs/wiki/MarvinJS).  
+  First set up [Ketcher](https://github.com/Chemical-Curation/chemcurator_vuejs/wiki/Ketcher) and [Marvin JS](https://github.com/Chemical-Curation/chemcurator_vuejs/wiki/Marvin-JS).  
   Then:  
   ```bash
   git clone https://github.com/Chemical-Curation/chemcurator_vuejs.git 
