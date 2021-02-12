@@ -1,1 +1,1 @@
-Welcome to the chemcurator_ws wiki!
+Welcome to the chemcurator_vuejs wiki!
