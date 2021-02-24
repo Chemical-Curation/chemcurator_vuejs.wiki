@@ -1,1 +1,1 @@
-Welcome to the chemcurator_vuejs wiki!
+All the wiki content has been moved to https://github.com/Chemical-Curation/chemcurator_django/wiki
